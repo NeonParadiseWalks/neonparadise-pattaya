@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071522">
+<meta name="description" content="Your free Pattaya travel companion from NeonParadiseWalks. Discover attractions, beaches, markets, hotels, food and useful visitor information.">
+<title>Neon Paradise Pattaya | Travel Guide</title>
+<style>
+:root {
+  --bg:#071522;
+  --panel:#102536;
+  --cyan:#00d9ff;
+  --text:#f4faff;
+  --muted:#a9bdca;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial, sans-serif;
+  line-height:1.5;
+}
+header {
+  padding:25px 20px 22px;
+  background:linear-gradient(145deg,#102b40,#071522);
+  border-bottom:1px solid #16465c;
+}
+.brand {
+  color:var(--cyan);
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:3px;
+}
+h1 {font-size:29px;line-height:1.15;margin:12px 0}
+header p {color:var(--muted);margin:0}
+main {padding:20px;max-width:760px;margin:auto}
+.search {
+  width:100%;
+  padding:15px;
+  border-radius:12px;
+  border:1px solid #285064;
+  background:#102536;
+  color:white;
+  font-size:16px;
+  margin-bottom:22px;
+}
+h2 {font-size:20px;margin:24px 0 12px}
+.intro {
+  background:linear-gradient(120deg,#07394b,#102536);
+  border:1px solid #08718b;
+  border-radius:16px;
+  padding:19px;
+  margin-bottom:22px;
+}
+.intro strong {color:var(--cyan)}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+}
+.tile {
+  display:block;
+  text-decoration:none;
+  color:var(--text);
+  background:var(--panel);
+  border:1px solid #234457;
+  border-radius:14px;
+  padding:16px 13px;
+  min-height:112px;
+}
+.tile:active {border-color:var(--cyan)}
+.emoji {font-size:26px;display:block;margin-bottom:8px}
+.tile strong {display:block;font-size:15px}
+.tile small {color:var(--muted);font-size:12px}
+.wide {
+  display:block;
+  background:var(--panel);
+  border:1px solid #234457;
+  border-radius:14px;
+  padding:16px;
+  margin:12px 0;
+  color:var(--text);
+  text-decoration:none;
+}
+.wide strong {color:var(--cyan)}
+.wide p {margin:5px 0 0;color:var(--muted);font-size:13px}
+footer {
+  text-align:center;
+  padding:30px 20px 95px;
+  color:var(--muted);
+  font-size:12px;
+}
+nav {
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  display:flex;
+  justify-content:space-around;
+  background:#0b1c2a;
+  border-top:1px solid #234457;
+  padding:11px 5px calc(11px + env(safe-area-inset-bottom));
+}
+nav a {
+  color:var(--cyan);
+  text-decoration:none;
+  font-size:12px;
+  text-align:center;
+}
+nav span {display:block;font-size:19px}
+.empty {display:none;color:var(--muted);padding:15px 0}
+@media(min-width:600px) {
+  .grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+
+<header id="home">
+  <div class="brand">NEONPARADISEWALKS</div>
+  <h1>NEON PARADISE<br><span style="color:#00d9ff">PATTAYA</span></h1>
+  <p>Your free guide to discovering Pattaya, Thailand.</p>
+</header>
+
+<main>
+  <section class="intro">
+    <strong>WELCOME TO PATTAYA!</strong>
+    <p>Explore the city, discover places to visit, find useful travel information and watch our Pattaya videos. Your visitor companion, all in one place.</p>
+  </section>
+
+  <input class="search" id="search" type="search" placeholder="🔎 Search Pattaya..." aria-label="Search Pattaya categories">
+
+  <section id="explore">
+    <h2>Explore Pattaya</h2>
+    <div class="grid" id="categories">
+      <a class="tile" data-search="beaches islands sea swimming" href="https://www.google.com/maps/search/beaches+in+Pattaya/">
+        <span class="emoji">🏖️</span><strong>Beaches & Islands</strong><small>Coastlines and island trips</small>
+      </a>
+      <a class="tile" data-search="attractions sightseeing things to do" href="https://www.google.com/maps/search/attractions+in+Pattaya/">
+        <span class="emoji">🎡</span><strong>Attractions</strong><small>Places to see and experience</small>
+      </a>
+      <a class="tile" data-search="hidden gems local places" href="https://www.google.com/maps/search/places+to+visit+in+Pattaya/">
+        <span class="emoji">💎</span><strong>Hidden Gems</strong><small>Discover somewhere different</small>
+      </a>
+      <a class="tile" data-search="shopping markets malls" href="https://www.google.com/maps/search/shopping+markets+in+Pattaya/">
+        <span class="emoji">🛍️</span><strong>Shopping & Markets</strong><small>Malls, markets and shops</small>
+      </a>
+      <a class="tile" data-search="food restaurants cafes street food" href="https://www.google.com/maps/search/restaurants+in+Pattaya/">
+        <span class="emoji">🍜</span><strong>Food & Restaurants</strong><small>Places to eat and drink</small>
+      </a>
+      <a class="tile" data-search="hotels accommodation stays" href="https://www.google.com/maps/search/hotels+in+Pattaya/">
+        <span class="emoji">🏨</span><strong>Hotels & Stays</strong><small>Find somewhere to stay</small>
+      </a>
+      <a class="tile" data-search="transport taxis baht bus getting around" href="https://www.google.com/maps/search/transport+in+Pattaya/">
+        <span class="emoji">🛺</span><strong>Getting Around</strong><small>Transport and local travel</small>
+      </a>
+      <a class="tile" data-search="learn thai language phrases" href="https://www.youtube.com/results?search_query=NeonParadiseWalks+Learn+Thai">
+        <span class="emoji">🇹🇭</span><strong>Learn Thai</strong><small>Useful words and phrases</small>
+      </a>
+      <a class="tile" data-search="visitor information travel tips safety" href="https://www.tourismthailand.org/Destinations/Provinces/Chon-Buri/464">
+        <span class="emoji">ℹ️</span><strong>Visitor Information</strong><small>Practical travel guidance</small>
+      </a>
+    </div>
+    <p class="empty" id="empty">No matching categories found. Try another search.</p>
+  </section>
+
+  <section id="videos">
+    <h2>Watch NeonParadiseWalks</h2>
+    <a class="wide" href="https://www.youtube.com/results?search_query=NeonParadiseWalks+Pattaya" target="_blank" rel="noopener">
+      <strong>▶ Explore our Pattaya videos</strong>
+      <p>Walkthroughs, attractions, hidden gems, tips and travel guides on YouTube.</p>
+    </a>
+    <a class="wide" href="https://www.youtube.com/results?search_query=NeonParadiseWalks+Pattaya+Shorts" target="_blank" rel="noopener">
+      <strong>📱 Watch Pattaya Shorts</strong>
+      <p>Quick ideas, useful information and places to discover.</p>
+    </a>
+  </section>
+
+  <section id="links">
+    <h2>Useful Travel Links</h2>
+    <a class="wide" href="https://www.google.com/maps/place/Pattaya,+Thailand/" target="_blank" rel="noopener">
+      <strong>📍 Pattaya on Google Maps</strong>
+      <p>Explore the city and find locations.</p>
+    </a>
+    <a class="wide" href="https://www.tourismthailand.org/" target="_blank" rel="noopener">
+      <strong>🌏 Tourism Authority of Thailand</strong>
+      <p>Official Thailand tourism information.</p>
+    </a>
+    <a class="wide" href="https://www.youtube.com/" target="_blank" rel="noopener">
+      <strong>▶ YouTube</strong>
+      <p>Visit YouTube to watch more travel content.</p>
+    </a>
+  </section>
+</main>
+
+<footer>
+  <strong style="color:#00d9ff">NEONPARADISEWALKS</strong>
+  <p>Your Pattaya travel companion.</p>
+  <p>Independent travel information. Always check current details before travelling.</p>
+</footer>
+
+<nav>
+  <a href="#home"><span>🏠</span>Home</a>
+  <a href="#explore"><span>🧭</span>Explore</a>
+  <a href="#videos"><span>▶️</span>Videos</a>
+  <a href="#links"><span>🔗</span>Links</a>
+</nav>
+
+<script>
+const search = document.getElementById('search');
+const tiles = document.querySelectorAll('.tile');
+const empty = document.getElementById('empty');
+
+search.addEventListener('input', () => {
+  const term = search.value.toLowerCase().trim();
+  let visible = 0;
+  tiles.forEach(tile => {
+    const match = (tile.innerText + ' ' + tile.dataset.search).toLowerCase().includes(term);
+    tile.style.display = match ? '' : 'none';
+    if (match) visible++;
+  });
+  empty.style.display = visible ? 'none' : 'block';
+});
+</script>
+
+</body>
+</html>
